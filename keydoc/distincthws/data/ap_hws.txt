@@ -24912,6 +24912,11 @@ kiNgotra
 kiYca
 kiYcana
 kiYcit
+kiYcijjYa
+kiYcitkara
+kiYcitkAla
+kiYcitprARa
+kiYcinmAtra
 kiYCandas
 kintanuH
 kintarhi
@@ -25714,6 +25719,9 @@ kulam
 kulaH
 kulA
 kulAkula
+kulAkulatiTiH
+kulAkulanakzatram
+kulAkulavAraH
 kulANkuraH
 kulANganA
 kulANgAraH
@@ -25727,6 +25735,7 @@ kulABimAnin
 kulAKyA
 kulAcAraH
 kulakarman
+kulaDarmaH
 kulAcAryaH
 kulaguruH
 kulADArakaH
@@ -25771,7 +25780,6 @@ kuladUzaRa
 kuladevatA
 kulaDana
 kulaDanam
-kulaDarmaH
 kulaDArakaH
 kulaDuryaH
 kulanandana
@@ -25840,7 +25848,7 @@ kulyA
 kulakkaH
 kulawaH
 kulawA
-kulawapatiH
+kulawApatiH
 kulatTaH
 kulatTikA
 kulahaRqakaH
@@ -25898,8 +25906,8 @@ kuvara
 kuvalam
 kuvalayAnanda
 kuvalayeSaH
-kuvalayin
 kuvalayita
+kuvalayin
 kuvalayinI
 kuvalI
 kuvAwaH

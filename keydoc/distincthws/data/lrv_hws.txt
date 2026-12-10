@@ -10510,7 +10510,7 @@ kAzWaka
 kAzWA
 kAzWika
 kAzWikA
-kAzWIla
+kAzWIlA
 kAs
 kAsA
 kAsakuMWa
@@ -10601,7 +10601,7 @@ kiMvadaMti
 kiMvadaMtI
 kiMvarAwaka
 kiMvA
-kiMvida
+kiMvid
 kiMvyApAra
 kiMSIla
 kiMsvit
